@@ -19,18 +19,18 @@ Made for Computational Thinking and Programming (2026CSAE100), Bennett Universit
 
 ## How to Run
 1. Install Python 3
-2. Download `digital_laundry_tracker.py`
+2. Download: `digital_laundry_tracker.py`
 3. Run: `python digital_laundry_tracker.py`
 
 ## Python Concepts Used
 Variables, conditions, loops, functions, lists, dictionaries, file handling, exception handling, and the `datetime` module.
 
 ## Future Improvements
-- Tkinter graphical interface
-- Separate student and laundry-staff modes
-- Notifications when laundry is ready
-- Option to change the expected return date
-- Backup/export of records
+- Tkinter graphical interface.
+- Separate student and laundry-staff modes.
+- Notifications when laundry is ready.
+- Option to change the expected return date.
+- Backup/export of records.
 
 ## Team
 | Name | Role |
